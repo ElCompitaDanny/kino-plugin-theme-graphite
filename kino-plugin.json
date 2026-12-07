@@ -1,7 +1,7 @@
 {
   "id": "theme-graphite",
   "name": "Graphite",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -25,7 +25,7 @@
         "surface": "#18181C",
         "surfaceHigh": "#26262C",
         "textPrimary": "#FFFFFF",
-        "textSecondary": "#9E9EA6",
+        "textSecondary": "#B4B4BC",
         "focus": "#FFFFFF",
         "onFocus": "#000000",
         "outline": "#484850",
@@ -270,6 +270,41 @@
           "railItemRadius": 16
         },
         "surfaces": {
+          "button": {
+            "fill": {
+              "type": "gradient",
+              "colors": [
+                "#FFFFFF",
+                "#EBEBF0"
+              ],
+              "angle": 180
+            },
+            "stroke": {
+              "width": 1,
+              "color": "#FFFFFF"
+            }
+          },
+          "buttonGhost": {
+            "fill": {
+              "type": "gradient",
+              "colors": [
+                "#2C2C32",
+                "#1E1E23"
+              ],
+              "angle": 180
+            },
+            "stroke": {
+              "width": 1,
+              "gradient": {
+                "type": "gradient",
+                "colors": [
+                  "#5C5C66",
+                  "#34343B"
+                ],
+                "angle": 135
+              }
+            }
+          },
           "rail": {
             "fill": {
               "type": "gradient",
@@ -414,6 +449,25 @@
                 ],
                 "angle": 135
               }
+            }
+          },
+          "navActive": {
+            "fill": {
+              "type": "gradient",
+              "colors": [
+                "#FFFFFF",
+                "#E5E5EA"
+              ],
+              "angle": 180
+            },
+            "stroke": {
+              "width": 1.5,
+              "color": "#FFFFFF"
+            },
+            "glow": {
+              "color": "#FFFFFF",
+              "radius": 12,
+              "alpha": 0.2
             }
           },
           "card": {
